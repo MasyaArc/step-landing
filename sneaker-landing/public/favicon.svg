@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#090e1f"/>
+
+  <rect
+    x="1.5"
+    y="1.5"
+    width="61"
+    height="61"
+    rx="14"
+    fill="none"
+    stroke="#30a6ef"
+    stroke-width="1.5"
+  />
+
+  <text
+    x="50%"
+    y="52%"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="Arial, sans-serif"
+    font-size="43"
+    font-weight="800"
+    fill="#f5f8ff"
+  >S</text>
+</svg>
